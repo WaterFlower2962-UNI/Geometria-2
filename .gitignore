@@ -1,0 +1,24 @@
+# Ignora i file temporanei di LaTeX
+*.aux
+*.bbl
+*.blg
+*.brf
+*.bcf
+*.fdb_latexmk
+*.fls
+*.idx
+*.ilg
+*.ind
+*.lof
+*.lot
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+*.run.xml
+*.synctex.gz
+
+# Ignora i file temporanei di sistema
+.DS_Store
+Thumbs.db
